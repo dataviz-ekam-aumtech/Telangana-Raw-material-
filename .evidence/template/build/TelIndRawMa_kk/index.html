@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="/favicon.ico" sizes="32x32" />
+		<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<link rel="manifest" href="/manifest.webmanifest" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script>
+			try {
+				/** @type {'light' | 'dark' | 'system'} */
+				const savedTheme = localStorage.getItem('evidence-theme') ?? 'system';
+				const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+				const theme = savedTheme === 'system' ? (prefersDark ? 'dark' : 'light') : savedTheme;
+				document.documentElement.classList.add(`theme-${theme}`);
+			} catch (e) {}
+		</script>
+		
+		<link href="/_app/immutable/assets/0.CJA0Iyeh.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/VennDiagram.D7OGjfZg.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/8.7A-F0U8E.css" rel="stylesheet">
+		<link rel="modulepreload" href="/_app/immutable/entry/start.BCHFN5aL.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/entry.axYRRYmR.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/scheduler.gFG90LV2.js">
+		<link rel="modulepreload" href="/_app/immutable/entry/app.D8-7e5g7.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/preload-helper.D7HrI6pR.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/index.BJJlzrSW.js">
+		<link rel="modulepreload" href="/_app/immutable/nodes/0.gjBpwYNs.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/VennDiagram.svelte_svelte_type_style_lang.D4m1anNi.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/index.rV6zwFgL.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/profile.BW8tN6E9.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/button.DmjgAsVw.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/stores.BSwOQtKe.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/index.BFczle9c.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/scroll.Cg7PTSUc.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/AccordionItem.DZkZpAmo.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/checkRequiredProps.o_C_V3S5.js">
+		<link rel="modulepreload" href="/_app/immutable/nodes/8.BxtxxLTA.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/await_block.C4lWa5jP.js"><title>Evidence</title><!-- HEAD_svelte-2igo1p_START --> <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@evidence_dev"><!-- HEAD_svelte-2igo1p_END -->
+	</head>
+	<body>
+		<script>
+			
+		</script>
+		<div>
+			<!-- SvelteKit Hydrated Content -->
+			   <div class="z-[1] fixed right-0 bottom-0 mx-10 my-6 w-80"></div> <div data-sveltekit-preload-data="hover" class="antialiased"> <header class="fixed w-full top-0 z-40 flex h-12 shrink-0 justify-start items-center gap-x-4 border-b border-base-300/50 bg-base-100/90 backdrop-blur print:hidden"><div class=" max-w-7xl mx-auto px-5 sm:px-6 md:px-12 flex flex-1 items-center justify-between" style="max-width:undefinedpx;"><div class="flex gap-x-4 items-center"><button type="button" class="text-base-content hover:bg-base-200 rounded-lg p-1 -ml-1 transition-all duration-500 md:hidden"><span class="sr-only" data-svelte-h="svelte-73kebv">Open sidebar</span> <svg class="w-5 h-5" width="100%" height="100%" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M4 6l16 0"></path><path d="M4 12l16 0"></path><path d="M4 18l16 0"></path></svg></button> <a href="/" class="text-sm font-bold text-base-content hidden md:block"><img src="/_app/immutable/assets/wordmark-black.rfl-FBgf.png" alt="Home" class="h-5 aspect-auto block dark:hidden" href="/"> <img src="/_app/immutable/assets/wordmark-white.C8ZS96Ri.png" alt="Home" class="h-5 aspect-auto hidden dark:block" href="/"></a></div> <div class="flex gap-2 text-sm items-center"> <div class="flex gap-2 items-center">   </div> <div class="relative"> <button type="button" tabindex="0" aria-controls="-nEkG_k2pR" aria-expanded="false" data-state="closed" id="AdgStYMBYR" data-melt-dropdown-menu-trigger="" data-menu-trigger="" class="inline-flex items-center justify-center font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-content-muted disabled:pointer-events-none disabled:opacity-50 hover:text-base-content h-8 rounded-md text-xs px-1 hover:bg-base-200 shadow-base-200" aria-label="Menu" data-button-root=""><svg class="h-6 w-6" width="100%" height="100%" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M19 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg></button> </div></div></div></header> <div class=" max-w-7xl print:w-[650px] print:md:w-[841px] mx-auto print:md:px-0 print:px-0 px-6 sm:px-8 md:px-12 flex justify-start" style="max-width:undefinedpx;"><div class="print:hidden">  <aside class="w-48 flex-none hidden md:flex"><div class="hidden: md:block fixed w-48 top-20 bottom-8 overflow-y-auto flex-1 text-sm pretty-scrollbar"><div class="flex flex-col pb-6"><a class="sticky top-0 bg-base-100 shadow shadow-base-100 font-semibold pb-1 mb-1 group inline-block capitalize hover:underline text-base-heading" href="/">Home</a>  <a class="group inline-block py-1 capitalize transition-all duration-100 text-primary" href="/TelIndRawMa_kk">TelIndRawMa kk  </a></div> </div> <div class="fixed bottom-0 text-xs py-2" data-svelte-h="svelte-fworv4"><a href="https://www.evidence.dev" class="bg-gradient-to-r inline-block antialiased font-medium">Built with Evidence</a></div></aside></div> <main class="md:pl-8 md:pr-8  mt-16 sm:mt-20 flex-grow overflow-x-hidden print:px-0 print:mt-8"><div class="print:hidden"><div class="flex items-start mt-0 whitespace-nowrap overflow-auto"><div class="inline-flex items-center text-sm capitalize gap-1 text-base-content-muted mb-2 sm:mb-4"><a href="/" class="hover:underline">Home </a><svg class="icon icon-tabler icon-tabler-chevron-right" width="12px" height="12px" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M9 6l6 6l-6 6"></path></svg> <a href="/TelIndRawMa_kk" class="hover:underline">TelIndRawMa kk</a></div></div></div> <article id="evidence-main-article" class="select-text markdown pb-10">       <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="over-container svelte-1ursthx"> </div> <div class="main-container svelte-13baoau"><h1 style="text-align: center;font-weight:bold; font-size: 25px; margin-bottom: 25px;" data-svelte-h="svelte-1emheo1">Telangana Industries Raw Material  Known Knowns</h1> <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"><div class="kpi-container svelte-13baoau">  <div class="contents print:hidden"><div class="mt-2 mb-4 ml-0 mr-2 inline-block"> <button type="button" tabindex="0" role="combobox" aria-haspopup="dialog" aria-expanded="false" data-state="closed" id="s-dAwEDvXy" data-melt-popover-trigger="" data-popover-trigger="" class="inline-flex items-center justify-center font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-content-muted disabled:pointer-events-none disabled:opacity-50 bg-transparent shadow-sm rounded-md px-3 text-xs min-w-5 h-8 border border-base-300 hover:bg-base-200 shadow-base-200" aria-label="Districts" data-button-root="">Districts  <div role="none" aria-orientation="vertical" aria-hidden data-orientation="vertical" data-melt-separator="" data-separator-root="" class="shrink-0 bg-base-300 w-[1px] mx-2 h-4"></div> Mahbubnagar <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" class="ml-2 h-4 w-4"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.93179 5.43179C4.75605 5.60753 4.75605 5.89245 4.93179 6.06819C5.10753 6.24392 5.39245 6.24392 5.56819 6.06819L7.49999 4.13638L9.43179 6.06819C9.60753 6.24392 9.89245 6.24392 10.0682 6.06819C10.2439 5.89245 10.2439 5.60753 10.0682 5.43179L7.81819 3.18179C7.73379 3.0974 7.61933 3.04999 7.49999 3.04999C7.38064 3.04999 7.26618 3.0974 7.18179 3.18179L4.93179 5.43179ZM10.0682 9.56819C10.2439 9.39245 10.2439 9.10753 10.0682 8.93179C9.89245 8.75606 9.60753 8.75606 9.43179 8.93179L7.49999 10.8636L5.56819 8.93179C5.39245 8.75606 5.10753 8.75606 4.93179 8.93179C4.75605 9.10753 4.75605 9.39245 4.93179 9.56819L7.18179 11.8182C7.35753 11.9939 7.64245 11.9939 7.81819 11.8182L10.0682 9.56819Z" fill="currentColor"></path></svg> </button> </div></div></div> <div class="kpi-container svelte-13baoau">  <div class="inline-block font-sans pt-2 pb-3 pl-0 mr-3 items-center align-top" style="
+        min-width: 18%;
+        max-width: none;
+		"><p class="text-sm align-top leading-none">Type </p> <div class="relative text-xl font-medium mt-1.5">   <span style="color: ">18 </span> </div> </div></div> <div class="kpi-container svelte-13baoau">  <div class="inline-block font-sans pt-2 pb-3 pl-0 mr-3 items-center align-top" style="
+        min-width: 18%;
+        max-width: none;
+		"><p class="text-sm align-top leading-none">Unit </p> <div class="relative text-xl font-medium mt-1.5">   <span style="color: ">18 </span> </div> </div></div></div> <div class="grid grid-cols-1 sm:grid-cols-2 gap-4"> <div id="areachartCarousel" class="carousel slide bar-chart-container svelte-13baoau" data-bs-ride="carousel"> <div class="carousel-indicators" data-svelte-h="svelte-sj34dz"><button type="button" data-bs-target="#areachartCarousel" data-bs-slide-to="0" class="active"></button> <button type="button" data-bs-target="#areachartCarousel" data-bs-slide-to="1"></button> <button type="button" data-bs-target="#areachartCarousel" data-bs-slide-to="2"></button> <button type="button" data-bs-target="#areachartCarousel" data-bs-slide-to="3"></button></div>  <div class="carousel-inner"> <div class="carousel-item active svelte-13baoau" id="areachart-container" style="padding:20px;"><h2 class="text-center font-bold text-lg mb-4" data-svelte-h="svelte-1lkds1b">Yearly Trend Analysis Across Units</h2> <div id="chart-container" style="width:100%;">    <div role="none" class="chart-container mt-2 mb-3 svelte-db4qxn"><div role="status" class="animate-pulse"><span class="sr-only" data-svelte-h="svelte-1wtojot">Loading...</span> <div class="bg-base-100 rounded-md max-w-[100%]" style="height:200px; margin-top: 15px; margin-bottom: 31px;"></div></div>  <div class="chart-footer svelte-db4qxn"> </div> </div> </div></div>  <div class="carousel-item svelte-13baoau" id="areachart-story" style="padding:20px;" data-svelte-h="svelte-5akc8c"><h2 class="text-center font-bold text-lg mb-4">Yearly Trend Analysis Across Units</h2> <p style="text-align: justify;">This section presents the annual trend of industrial units based on the year in which applications were filed. The data helps us understand how industrial development has progressed over time in Telangana. By observing the yearly trends, it becomes easier to identify years with significant growth or decline in registrations. This can be correlated with government policies, economic events, or infrastructure improvements. 
+        Analysts and policymakers can also use this data to predict future trends and plan for resource allocation accordingly. Regions showing consistent growth may need further investments, whereas districts with stagnant trends could benefit from targeted development programs. The data also allows businesses to explore opportunities in emerging regions. 
+        Understanding trends over several years provides a clearer picture of the industrial landscape and can help shape decisions that promote balanced regional development and sustained economic growth across Telangana.</p></div>  <div class="carousel-item svelte-13baoau" id="areachart-story-telugu" style="padding:20px;" data-svelte-h="svelte-1dyetvh"><h2 class="text-center font-bold text-lg mb-4">యేడు వారీ పరిశ్రమల ధోరణి విశ్లేషణ</h2> <p style="text-align: justify;">ఈ విభాగం దరఖాస్తు సమర్పించిన సంవత్సరాన్ని ఆధారంగా చేసుకుని పరిశ్రమల వార్షిక ధోరణిని చూపిస్తుంది. తెలంగాణలో పరిశ్రమల అభివృద్ధి కాలక్రమేణా ఎలా మారిందో ఈ డేటా ద్వారా అర్థం చేసుకోవచ్చు. ప్రతి సంవత్సరంలో నమోదైన పరిశ్రమల సంఖ్యను పరిశీలించడం ద్వారా పెరుగుదల లేదా తగ్గుదల ఉన్న సంవత్సరాలను గుర్తించవచ్చు. 
+        ప్రభుత్వ విధానాలు, ఆర్థిక పరిస్థితులు, మౌలిక వసతుల అభివృద్ధితో ఈ మార్పులను అనుసంధానించవచ్చు. ఈ సమాచారం ఆధారంగా భవిష్యత్‌లో పెట్టుబడులకు, వనరుల కేటాయింపుకు సరైన ప్రణాళిక రూపొందించవచ్చు. కొన్ని జిల్లాలలో పరిశ్రమలు వేగంగా పెరుగుతుండగా, మరికొన్నింటిలో స్థిరంగా ఉండడం కనిపిస్తుంది. 
+        ఇటువంటి ప్రాంతాలను గుర్తించి ప్రత్యేక అభివృద్ధి కార్యక్రమాలను చేపట్టేందుకు ఇది సహాయపడుతుంది. వ్యాపార అవకాశాలను పరిశీలించే వారికి కూడా ఇది విలువైన మార్గదర్శకంగా మారుతుంది. దీర్ఘకాలిక పరిశ్రమల అభివృద్ధిని అర్థం చేసుకుని, సమతుల్య ప్రాంతీయ వృద్ధిని ప్రోత్సహించేందుకు ఈ డేటా ఉపయోగపడుతుంది.</p></div>  <div class="carousel-item svelte-13baoau" id="areachart-story-hindi" style="padding:20px;" data-svelte-h="svelte-n8qgm5"><h2 class="text-center font-bold text-lg mb-4">वर्षवार औद्योगिक इकाइयों की प्रवृत्ति विश्लेषण</h2> <p style="text-align: justify;">यह अनुभाग उन औद्योगिक इकाइयों के वार्षिक प्रवृत्तियों का विश्लेषण प्रस्तुत करता है, जो आवेदन दायर करने के वर्ष पर आधारित है। इस डेटा से यह समझने में मदद मिलती है कि तेलंगाना में विभिन्न वर्षों में उद्योगों का विकास किस प्रकार हुआ। 
+        वर्षों में पंजीकरण की संख्या में होने वाले उतार-चढ़ाव को देखकर नीति निर्माता उन कारकों का अध्ययन कर सकते हैं जिन्होंने वृद्धि या गिरावट में योगदान दिया। यह आर्थिक योजनाओं, सरकारी पहल, और बुनियादी ढाँचे में सुधार से भी जुड़ा हो सकता है। 
+        यह जानकारी भविष्य की योजनाओं के निर्माण और निवेश की प्राथमिकताओं को तय करने में मदद करती है। जिन जिलों में लगातार वृद्धि देखी जाती है, वहाँ अधिक निवेश की आवश्यकता हो सकती है, जबकि स्थिर या धीमी वृद्धि वाले क्षेत्रों के लिए विशेष प्रयास किए जा सकते हैं। 
+        यह डेटा व्यवसायों के लिए नए अवसरों की खोज में भी सहायक है। समय के साथ औद्योगिक वृद्धि का विश्लेषण क्षेत्रीय विकास और आर्थिक संतुलन सुनिश्चित करने के लिए महत्वपूर्ण भूमिका निभाता है।</p></div></div></div> <div id="treemapCarousel" class="carousel slide bar-chart-container svelte-13baoau" data-bs-ride="carousel"> <div class="carousel-indicators" data-svelte-h="svelte-1hhh3p"><button type="button" data-bs-target="#treemapCarousel" data-bs-slide-to="0" class="active"></button> <button type="button" data-bs-target="#treemapCarousel" data-bs-slide-to="1"></button> <button type="button" data-bs-target="#treemapCarousel" data-bs-slide-to="2"></button> <button type="button" data-bs-target="#treemapCarousel" data-bs-slide-to="3"></button></div>  <div class="carousel-inner"> <div class="carousel-item active svelte-13baoau" id="treemap-container"><h2 class="text-center font-bold text-lg mb-4" data-svelte-h="svelte-5k62i6">Top 10 Mandals Across Raw Material Type</h2> <div id="chart-container" style="width:100%;"> <div role="none" class="chart-container mt-2 mb-3 svelte-db4qxn"><div role="status" class="animate-pulse"><span class="sr-only" data-svelte-h="svelte-1wtojot">Loading...</span> <div class="bg-base-100 rounded-md max-w-[100%]" style="height:291px; margin-top: 15px; margin-bottom: 31px;"></div></div>   </div> </div></div>  <div class="carousel-item svelte-13baoau" id="treemap-story" style="padding:20px;" data-svelte-h="svelte-ywhfok"><h2 class="text-center font-bold text-lg mb-4">Top 10 Mandals Across Raw Material Type</h2> <p style="text-align: justify;">This section presents a ranking of the top 10 mandals based on the count of raw material types utilized in industrial activities. It helps stakeholders understand which regions have a higher diversity of raw materials, and which mandals are key hubs for industrial development. By analyzing this data, policymakers and businesses can identify clusters of raw material usage and target investment opportunities accordingly.
+        The information is useful for improving supply chain management, enhancing resource distribution, and designing policies that promote balanced industrial growth. Additionally, this dataset provides insights into how local industries are utilizing available resources, which may influence future infrastructure projects and raw material procurement strategies. 
+        Understanding mandals with high raw material usage also assists in identifying regions where further development or policy intervention may be required.</p></div>  <div class="carousel-item svelte-13baoau" id="treemap-story-telugu" style="padding:20px;" data-svelte-h="svelte-17bxhqz"><h2 class="text-center font-bold text-lg mb-4">కచచద ధా 10 మండలాలు - ముడి పదార్థాల రకం</h2> <p style="text-align: justify;">ఈ విభాగం పరిశ్రమల కార్యకలాపాలలో ఉపయోగించబడుతున్న ముడి పదార్థాల రకాల ఆధారంగా టాప్ 10 మండలాలను చూపిస్తుంది. 
+        విభిన్న ముడి పదార్థాల వినియోగం అధికంగా ఉన్న మండలాలను గుర్తించడం ద్వారా పరిశ్రమల అభివృద్ధిని అర్థం చేసుకోవచ్చు. ఈ సమాచారం పెట్టుబడులకు సరైన ప్రాంతాలను ఎంపిక చేయడంలో మరియు సరఫరా గొలుసును మెరుగుపరచడంలో ఉపయోగపడుతుంది.
+        ముడి పదార్థాల సరఫరా మరియు డిమాండ్‌ను సమతుల్యం చేయడానికి ఇది కీలకంగా పనిచేస్తుంది. అంతేకాకుండా, పరిశ్రమల విస్తరణకు సరైన విధానాలను రూపొందించడానికి కూడా ఇది దోహదపడుతుంది.
+        స్థానిక పరిశ్రమల అవసరాలను తెలుసుకుని, ప్రభుత్వం మరియు వ్యాపార సంస్థలు సరైన సహకారాలను అందించగలవు. మొత్తం మీద, ఈ డేటా తెలంగాణలో పరిశ్రమల అభివృద్ధికి కొత్త అవకాశాలను కల్పించడంలో సహాయపడుతుంది.</p></div>  <div class="carousel-item svelte-13baoau" id="treemap-story-hindi" data-svelte-h="svelte-sibx74"><h2 class="text-center font-bold text-lg mb-4">शीर्ष 10 मंडल - कच्चे माल के प्रकार</h2> <p style="text-align: justify;">यह अनुभाग औद्योगिक गतिविधियों में उपयोग किए जा रहे कच्चे माल के प्रकारों की संख्या के आधार पर शीर्ष 10 मंडलों की रैंकिंग प्रस्तुत करता है। इससे यह समझने में मदद मिलती है कि किन क्षेत्रों में कच्चे माल की विविधता अधिक है और किन क्षेत्रों में औद्योगिक गतिविधियाँ तेज़ हैं।
+        यह जानकारी व्यवसायों को सही निवेश स्थल चुनने में मदद करती है और नीति निर्माताओं को संसाधनों के वितरण की योजना बनाने में सहारा देती है। आपूर्ति श्रृंखला को बेहतर बनाने और कच्चे माल की मांग को समझने के लिए यह डेटा महत्वपूर्ण है।
+        इससे पता चलता है कि किन क्षेत्रों में औद्योगिक विकास की अधिक संभावना है और कहाँ नीतिगत हस्तक्षेप की आवश्यकता हो सकती है। कुल मिलाकर, यह डेटा तेलंगाना में औद्योगिक विस्तार और आर्थिक विकास की दिशा में एक उपयोगी मार्गदर्शक है।</p></div></div></div></div> <div id="mapCarousel" class="carousel slide bar-chart-container svelte-13baoau" data-bs-ride="carousel"> <div class="carousel-indicators" data-svelte-h="svelte-1wysd15"><button type="button" data-bs-target="#mapCarousel" data-bs-slide-to="0" class="active"></button> <button type="button" data-bs-target="#mapCarousel" data-bs-slide-to="1"></button> <button type="button" data-bs-target="#mapCarousel" data-bs-slide-to="2"></button> <button type="button" data-bs-target="#mapCarousel" data-bs-slide-to="3"></button></div>  <div class="carousel-inner"> <div class="carousel-item active svelte-13baoau" id="map-container"><h2 class="text-center font-bold text-lg mb-4" data-svelte-h="svelte-11sgiua">Geo Representation of Districts by Units</h2> <div id="chart-container" style="width:100%;"><div class="mt-2 mb-4"> <div class="relative break-inside-avoid svelte-yv4zwj"> <div class="z-0 rounded-md focus:outline-none svelte-yv4zwj" style="height: 300px;"><div class="svelte-yv4zwj">  </div> </div> </div></div></div></div>  <div class="carousel-item svelte-13baoau" id="map-story" style="padding:20px;" data-svelte-h="svelte-129tkvb"><h2 class="text-center font-bold text-lg mb-4">Geo Representation of Districts by Units</h2> <p style="text-align: justify;">This section provides a geographical representation of industrial units across different districts in Telangana. The data offers a clear view of how industries are spread across the region, enabling better planning and analysis. Understanding the distribution of industrial units helps stakeholders identify areas with high industrial activity and areas that require further development.
+        The geographical visualization also assists in understanding supply chains, logistics, and infrastructure requirements for industries. It supports decision-making for government policies and investments. Moreover, seeing how units are clustered can provide insights into regional strengths and challenges.
+        This information is vital for promoting balanced growth and ensuring that industries are not limited to a few key areas but are encouraged to expand into emerging districts. It also helps in tracking how industrial development correlates with employment opportunities and local economic development.</p></div>  <div class="carousel-item svelte-13baoau" id="map-story-telugu" style="padding:20px;" data-svelte-h="svelte-1l7p2r"><h2 class="text-center font-bold text-lg mb-4">మండలాల భౌగోళిక ప్రాతినిధ్యం - పరిశ్రమల యూనిట్లు</h2> <p style="text-align: justify;">ఈ విభాగం తెలంగాణ రాష్ట్రంలోని వివిధ జిల్లాల్లో పరిశ్రమల యూనిట్ల భౌగోళిక పంపిణీని చూపిస్తుంది. 
+        పరిశ్రమలు ఎక్కడ ఎంతగా అభివృద్ధి చెందుతున్నాయో అర్థం చేసుకోవడానికి ఈ డేటా ఉపయోగపడుతుంది. ఎక్కువగా పరిశ్రమలు ఉన్న ప్రాంతాలను గుర్తించి, పెట్టుబడులకు సరైన ప్రాంతాలను ఎంపిక చేయడంలో ఇది సహాయపడుతుంది.
+        భౌగోళికంగా పరిశ్రమల విస్తరణను తెలుసుకోవడం వల్ల సరఫరా గొలుసులు, రవాణా సౌకర్యాలు మరియు మౌలిక వసతుల అవసరాలను సులభంగా విశ్లేషించవచ్చు. 
+        ప్రభుత్వం మరియు వ్యాపార సంస్థలు దీని ఆధారంగా సరైన విధానాలు రూపొందించి, అభివృద్ధికి తగిన చర్యలు తీసుకోవచ్చు.
+        పరిశ్రమల కేంద్రీకరణను అర్థం చేసుకోవడం ద్వారా ఉపాధి అవకాశాలను పెంచడం మరియు ప్రాంతీయ అభివృద్ధిని ప్రోత్సహించడం సాధ్యం అవుతుంది. మొత్తం మీద, ఇది పరిశ్రమల వృద్ధిని సమతుల్యం చేయడంలో కీలకంగా ఉపయోగపడే డేటా.</p></div>  <div class="carousel-item svelte-13baoau" id="map-story-hindi" style="padding:20px;" data-svelte-h="svelte-8mqfny"><h2 class="text-center font-bold text-lg mb-4">जिलों का भौगोलिक प्रतिनिधित्व - औद्योगिक इकाइयाँ</h2> <p style="text-align: justify;">यह अनुभाग विभिन्न जिलों में औद्योगिक इकाइयों के भौगोलिक वितरण को दर्शाता है। यह डेटा यह समझने में मदद करता है कि उद्योग कहाँ कितनी मात्रा में फैले हुए हैं और किन क्षेत्रों में अधिक विकास की संभावना है। 
+        इससे नीति निर्माताओं और व्यवसायों को बेहतर निर्णय लेने में सहायता मिलती है। अधिक औद्योगिक गतिविधि वाले जिलों की पहचान कर निवेश और योजनाओं की दिशा तय की जा सकती है।
+        आपूर्ति श्रृंखला, परिवहन और बुनियादी ढाँचे की योजना बनाने के लिए भी यह डेटा उपयोगी है। यह समझना कि उद्योग किस तरह से फैले हैं, विकास की दिशा में महत्वपूर्ण भूमिका निभाता है।
+        इससे क्षेत्रीय रोजगार बढ़ाने, आर्थिक गतिविधियों को संतुलित करने और नई औद्योगिक संभावनाओं को प्रोत्साहित करने में मदद मिलती है। कुल मिलाकर यह डेटा औद्योगिक विकास और स्थानीय अर्थव्यवस्था के लिए एक महत्वपूर्ण साधन है।</p></div></div></div></div></article></main> <div class="print:hidden"><aside class="hidden lg:block w-48"><div class="fixed w-48 top-20 bottom-20 pl-4 px-3 overflow-auto pretty-scrollbar"></div></aside></div></div></div>  
+			<script type="application/json" data-sveltekit-fetched data-url="/api/customFormattingSettings.json/GET.json">{"status":200,"statusText":"","headers":{},"body":"{\"customFormattingSettings\":{\"version\":\"1.0\",\"customFormats\":[]}}"}</script>
+			<script type="application/json" data-sveltekit-fetched data-url="/api/pagesManifest.json">{"status":200,"statusText":"","headers":{},"body":"{\"label\":\"Home\",\"href\":\"/\",\"children\":{\"TelIndRawMa_kk\":{\"label\":\"TelIndRawMa kk\",\"href\":\"/TelIndRawMa_kk\",\"children\":{},\"isTemplated\":false,\"isPage\":true}},\"isTemplated\":false,\"isPage\":true}"}</script>
+			<script type="application/json" data-sveltekit-fetched data-url="/api//TelIndRawMa_kk/evidencemeta.json">{"status":200,"statusText":"","headers":{},"body":"{\"queries\":[{\"id\":\"table\",\"compiledQueryString\":\"select * from Telangana_Industries_Raw_Material_data.TIRMD\",\"inputQueryString\":\"select * from Telangana_Industries_Raw_Material_data.TIRMD\",\"compiled\":false,\"inline\":true},{\"id\":\"district\",\"compiledQueryString\":\"select distinct district\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\",\"inputQueryString\":\"select distinct district\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\",\"compiled\":false,\"inline\":true},{\"id\":\"raw_material_type\",\"compiledQueryString\":\"select count(raw_material_type) as type\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\nwhere district = '${inputs.district.value}'\",\"inputQueryString\":\"select count(raw_material_type) as type\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\nwhere district = '${inputs.district.value}'\",\"compiled\":false,\"inline\":true},{\"id\":\"name_of_unit\",\"compiledQueryString\":\"select count(name_of_unit) as unit\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\nwhere district = '${inputs.district.value}'\",\"inputQueryString\":\"select count(name_of_unit) as unit\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\nwhere district = '${inputs.district.value}'\",\"compiled\":false,\"inline\":true},{\"id\":\"yearly_trend_analysis_across_units\",\"compiledQueryString\":\"select extract(year from application_filed_date::date) as year, count(name_of_unit) as units\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\nwhere district = '${inputs.district.value}'\\ngroup by 1\",\"inputQueryString\":\"select extract(year from application_filed_date::date) as year, count(name_of_unit) as units\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\nwhere district = '${inputs.district.value}'\\ngroup by 1\",\"compiled\":false,\"inline\":true},{\"id\":\"Geo_representation_of_districts_by_units\",\"compiledQueryString\":\"select d.District,d.Latitude,d.Longitude,count(t.name_of_unit) as name\\nfrom Telangana_Industries_Raw_Material_data.TIRMD t\\njoin district.districts d\\non d.District = t.district\\ngroup by 1,2,3\",\"inputQueryString\":\"select d.District,d.Latitude,d.Longitude,count(t.name_of_unit) as name\\nfrom Telangana_Industries_Raw_Material_data.TIRMD t\\njoin district.districts d\\non d.District = t.district\\ngroup by 1,2,3\",\"compiled\":false,\"inline\":true},{\"id\":\"Top_10_mandals_acoss_raw_material_type\",\"compiledQueryString\":\"select mandal,count(raw_material_type) as type\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\ngroup by 1\\norder by 2 desc\\nlimit 10\",\"inputQueryString\":\"select mandal,count(raw_material_type) as type\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\ngroup by 1\\norder by 2 desc\\nlimit 10\",\"compiled\":false,\"inline\":true},{\"id\":\"test_data\",\"compiledQueryString\":\"select mandal as name, type as value\\nfrom (select mandal,count(raw_material_type) as type\\nfrom Telangana_Industries_Raw_Material_data.TIRMD\\ngroup by 1\\norder by 2 desc\\nlimit 10)\",\"inputQueryString\":\"select mandal as name, type as value\\nfrom ${Top_10_mandals_acoss_raw_material_type}\",\"compiled\":true,\"inline\":true}]}"}</script>
+			<script>
+				{
+					__sveltekit_1ug20yn = {
+						base: ""
+					};
+
+					const element = document.currentScript.parentElement;
+
+					const data = [null,null];
+
+					Promise.all([
+						import("/_app/immutable/entry/start.BCHFN5aL.js"),
+						import("/_app/immutable/entry/app.D8-7e5g7.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data,
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		
+
+			<!-- SplashScreen -->
+			<div
+				aria-disabled
+				id="__evidence_project_splash"
+				data-test-id="__evidence_project_splash"
+				style="visibility: hidden"
+			>
+				<svg width="100" height="100" viewBox="-8 -8 588 588" xmlns="http://www.w3.org/2000/svg">
+					<path
+						d="M7.19462e-05 74.3583C109.309 74.3583 195.795 86.2578 286.834 37.825C377.872 -10.6077 466.416 1.29174 573.667 1.29175L573.667 126.549C466.416 126.549 377.373 114.91 286.834 163.082C196.294 211.254 109.309 199.615 6.11417e-05 199.615L7.19462e-05 74.3583Z"
+						class="draw-path"
+					/>
+					<path
+						d="M573.669 499.31C464.36 499.31 377.874 487.411 286.835 535.843C195.797 584.276 107.252 572.377 0.0014801 572.377V447.12C107.252 447.12 196.295 458.758 286.835 410.586C377.375 362.415 464.36 374.053 573.669 374.053V499.31Z"
+						class="draw-path"
+					/>
+					<path
+						d="M452.896 186.499C395.028 187.686 341.581 194.947 286.835 224.074C211.396 264.212 136.995 262.826 52.2355 261.247C35.2696 260.931 17.8887 260.608 0.0014801 260.608V385.865C18.1032 385.865 35.6721 386.204 52.81 386.534C137.212 388.162 211.162 389.589 286.835 349.331C341.838 320.07 395.18 312.831 452.896 311.685V186.499Z"
+						class="draw-path"
+					/>
+				</svg>
+			</div>
+		</div>
+	</body>
+</html>
+
+<style>
+	#__evidence_project_splash {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100vw;
+		height: 100vh;
+		background-color: #ffffff;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		z-index: 9999;
+	}
+
+	.theme-dark #__evidence_project_splash {
+		background-color: #000000;
+	}
+
+	.draw-path {
+		fill: #000000;
+		animation: blinking-logo 2s;
+		animation-fill-mode: both;
+		animation-iteration-count: infinite;
+		animation-timing-function: ease-in-out;
+	}
+
+	.theme-dark .draw-path {
+		fill: #ffffff;
+	}
+
+	@keyframes blinking-logo {
+		0% {
+			fill-opacity: 1;
+		}
+		50% {
+			fill-opacity: 0.2;
+		}
+		100% {
+			fill-opacity: 1;
+		}
+	}
+</style>

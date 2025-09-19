@@ -1,0 +1,7 @@
+# This file was automatically generated
+name: Telangana_Industries_Raw_Material_data
+type: postgres
+options:
+  database: aumtech_Ekam_db
+  host: 31.56.21.82
+  port: 5432
